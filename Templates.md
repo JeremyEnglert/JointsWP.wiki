@@ -15,7 +15,7 @@ JointsWP is easy to edit and extend. There is already a wide range of functional
 + header.php
 + index.php
 + page-custom.php
-+ **page-full-width.php**
++ **page-full-width.php**  
     An optional page template with no sidebar call.
 + **page.php**  
     This will be the standard template for all pages unless declared otherwise in your code or chosen from the template dropdown on each page. This template includes a right-hand sidebar.
